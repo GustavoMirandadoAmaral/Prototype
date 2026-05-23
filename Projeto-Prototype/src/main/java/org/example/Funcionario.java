@@ -14,16 +14,8 @@ public class Funcionario implements Cloneable{
         this.localNascimento = localNascimento;
     }
 
-    public int getId() {
-        return id;
-    }
-
     public void setId(int matricula) {
         this.id = matricula;
-    }
-
-    public String getNome() {
-        return nome;
     }
 
     public void setNome(String nome) {
@@ -32,18 +24,6 @@ public class Funcionario implements Cloneable{
 
     public Funcao getFuncao() {
         return funcao;
-    }
-
-    public void setFuncao(Funcao funcao) {
-        this.funcao = funcao;
-    }
-
-    public String getLocalNascimento() {
-        return localNascimento;
-    }
-
-    public void setLocalNascimento(String localNascimento) {
-        this.localNascimento = localNascimento;
     }
 
     @Override
